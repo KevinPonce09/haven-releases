@@ -8,6 +8,8 @@ Reproductor de música para Windows, hecho en Rust, que toca la música de tu pr
 - **Modo DJ**: mezcla a tempo las canciones que elijas, pasando batería, bajo y voz por separado.
 - **Karaoke**: quita la voz de cualquier canción y pinta la letra a medida que se canta.
 - **Letras** sincronizadas, buscadas en [LRCLIB](https://lrclib.net/). Si el servidor tiene los tiempos de cada sílaba (archivos `.ttml`), se pintan al ritmo de la voz; si solo hay tiempo por línea, la app estima el avance dentro de la línea. Con romaji y traducción cuando el servidor las trae.
+- **Radio de una canción**: al poner una canción suelta se arma una cola de hasta 15 que van con ella (parecidas, del mismo género y artista). Los álbumes y playlists conservan su orden.
+- **Me gusta**, portada en grande y un fondo animado del espacio mientras suena la música.
 - **Importar playlists** de YouTube, Spotify, Deezer o Apple Music: arma la lista con las canciones que ya están en tu servidor. No descarga música.
 - Ecualizador, velocidad y tono, repetir un tramo, canciones guardadas para escuchar sin internet y barra lateral que se puede ocultar (botón ☰ o `Ctrl+B`).
 
