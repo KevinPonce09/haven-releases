@@ -19,7 +19,11 @@ Reproductor de música para Windows, hecho en Rust, que toca la música de tu pr
 
 **Haven no trae música ni letras**: hace falta un servidor.
 
-- **Si alguien te da acceso al suyo**: pídele la dirección, tu usuario y tu contraseña (una cuenta tuya, no la del administrador). Si el servidor está en una red privada (por ejemplo con Tailscale), primero tienes que unirte a esa red como te indique esa persona.
+- **Si alguien te da acceso al suyo**, paso a paso:
+  1. Pídele tres datos: la dirección del servidor, tu usuario y tu contraseña (una cuenta tuya, no la del administrador).
+  2. Si el servidor está en una red privada con [Tailscale](https://tailscale.com/download), instálalo en tu PC e inicia sesión. Después acepta la invitación o el equipo compartido que esa persona te envíe.
+  3. Instala Haven (arriba) y, en la pantalla de entrada, escribe la dirección, el usuario y la contraseña.
+  4. Si no conecta: comprueba que Tailscale esté activo (ícono junto al reloj) y que la dirección esté escrita completa, con `https://` o `http://` y el puerto.
 - **Si quieres el tuyo**: instala [Navidrome](https://www.navidrome.org/docs/installation/windows/) y apúntalo a tu carpeta de música; en la misma PC la dirección es `http://127.0.0.1:4533`.
 
 Requisitos: Windows 10 (1809) o posterior de 64 bits y unos 2 GB libres. El karaoke usa la tarjeta gráfica si admite DirectX 12; si no, el procesador.
